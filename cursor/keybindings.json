@@ -1,0 +1,218 @@
+[
+  {
+    "key": "ctrl+e",
+    "command": "workbench.action.quickOpen",
+    "when": "!inQuickOpen"
+  },
+  {
+    "key": "ctrl+e",
+    "command": "workbench.action.quickOpenNavigateNextInRecentFilesPicker",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "cmd+e",
+    "command": "workbench.action.quickOpen",
+    "when": "!inQuickOpen"
+  },
+  {
+    "key": "cmd+e",
+    "command": "workbench.action.quickOpenNavigateNextInRecentFilesPicker",
+    "when": "inQuickOpen"
+  },
+  {
+    "key": "cmd+1",
+    "command": "workbench.action.openEditorAtIndex1"
+  },
+  {
+    "key": "cmd+2",
+    "command": "workbench.action.openEditorAtIndex2"
+  },
+  {
+    "key": "cmd+3",
+    "command": "workbench.action.openEditorAtIndex3"
+  },
+  {
+    "key": "cmd+4",
+    "command": "workbench.action.openEditorAtIndex4"
+  },
+  {
+    "key": "cmd+5",
+    "command": "workbench.action.openEditorAtIndex5"
+  },
+  {
+    "key": "cmd+6",
+    "command": "workbench.action.openEditorAtIndex6"
+  },
+  {
+    "key": "cmd+7",
+    "command": "workbench.action.openEditorAtIndex7"
+  },
+  {
+    "key": "cmd+8",
+    "command": "workbench.action.openEditorAtIndex8"
+  },
+  {
+    "key": "cmd+9",
+    "command": "workbench.action.openEditorAtIndex9"
+  },
+  {
+    "key": "alt+cmd+n",
+    "command": "editor.action.nextMatchFindAction",
+    "when": "findWidgetVisible"
+  },
+  {
+    "key": "alt+cmd+n",
+    "command": "search.action.focusNextSearchResult",
+    "when": "searchViewletFocus"
+  },
+  {
+    "key": "cmd+shift+.",
+    "command": "workbench.files.action.collapseExplorerFolders",
+    "when": "filesExplorerFocus"
+  },
+  {
+    "key": "ctrl+1",
+    "command": "workbench.action.openEditorAtIndex1"
+  },
+  {
+    "key": "ctrl+2",
+    "command": "workbench.action.openEditorAtIndex2"
+  },
+  {
+    "key": "ctrl+3",
+    "command": "workbench.action.openEditorAtIndex3"
+  },
+  {
+    "key": "ctrl+4",
+    "command": "workbench.action.openEditorAtIndex4"
+  },
+  {
+    "key": "ctrl+5",
+    "command": "workbench.action.openEditorAtIndex5"
+  },
+  {
+    "key": "ctrl+6",
+    "command": "workbench.action.openEditorAtIndex6"
+  },
+  {
+    "key": "ctrl+7",
+    "command": "workbench.action.openEditorAtIndex7"
+  },
+  {
+    "key": "ctrl+8",
+    "command": "workbench.action.openEditorAtIndex8"
+  },
+  {
+    "key": "ctrl+9",
+    "command": "workbench.action.openEditorAtIndex9"
+  },
+  {
+    "key": "alt+ctrl+n",
+    "command": "editor.action.nextMatchFindAction",
+    "when": "findWidgetVisible"
+  },
+  {
+    "key": "alt+ctrl+n",
+    "command": "search.action.focusNextSearchResult",
+    "when": "searchViewletFocus"
+  },
+  {
+    "key": "ctrl+shift+.",
+    "command": "workbench.files.action.collapseExplorerFolders",
+    "when": "filesExplorerFocus"
+  },
+  {
+    "key": "cmd+shift+,",
+    "command": "list.expand",
+    "when": "filesExplorerFocus"
+  },
+  {
+    "key": "ctrl+shift+,",
+    "command": "list.expand",
+    "when": "filesExplorerFocus"
+  },
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.terminal.toggleTerminal"
+  },
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.closePanel",
+    "when": "panelVisible && activePanel == terminal || panelVisible && terminalViewShowing || panelVisible && terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == terminal"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "workbench.view.scm"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "workbench.action.closeSidebar",
+    "when": "sideBarVisible && activeViewlet == workbench.view.scm || sideBarVisible && view.workbench.scm.visible"
+  },
+  {
+    "key": "ctrl+g",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == workbench.view.scm"
+  },
+  {
+    "key": "ctrl+r",
+    "command": "workbench.view.explorer"
+  },
+  {
+    "key": "ctrl+r",
+    "command": "workbench.action.closeSidebar",
+    "when": "sideBarVisible && activeViewlet == workbench.view.explorer || sideBarVisible && view.workbench.explorer.fileView.visible"
+  },
+  {
+    "key": "ctrl+r",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == workbench.view.explorer"
+  },
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.terminal.toggleTerminal"
+  },
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.closePanel",
+    "when": "panelVisible && activePanel == terminal || panelVisible && terminalViewShowing || panelVisible && terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == terminal"
+  },
+  {
+    "key": "cmd+g",
+    "command": "workbench.view.scm"
+  },
+  {
+    "key": "cmd+g",
+    "command": "workbench.action.closeSidebar",
+    "when": "sideBarVisible && activeViewlet == workbench.view.scm || sideBarVisible && view.workbench.scm.visible"
+  },
+  {
+    "key": "cmd+g",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == workbench.view.scm"
+  },
+  {
+    "key": "cmd+r",
+    "command": "workbench.view.explorer"
+  },
+  {
+    "key": "cmd+r",
+    "command": "workbench.action.closeSidebar",
+    "when": "sideBarVisible && activeViewlet == workbench.view.explorer || sideBarVisible && view.workbench.explorer.fileView.visible"
+  },
+  {
+    "key": "cmd+r",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarVisible && activeAuxiliary == workbench.view.explorer"
+  }
+]
