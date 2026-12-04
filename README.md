@@ -1,6 +1,6 @@
 # Personal editor settings
 
-This repo backs up my Cursor / Grok Build user settings and shortcuts so I can restore them on another Mac or reuse them in another editor.
+This repo stores my personal VS Code settings and keyboard shortcuts so I can reuse them across editors and machines.
 
 | File | Contents |
 | --- | --- |
