@@ -4,18 +4,18 @@ This repo backs up my Cursor / Grok Build user settings and shortcuts so I can r
 
 | File | Contents |
 | --- | --- |
-| [cursor/settings.json](cursor/settings.json) | Editor appearance, formatting, inline suggestions, and extension preferences |
-| [cursor/keybindings.json](cursor/keybindings.json) | Keyboard shortcuts, including the sidebar toggle fix |
+| [vscode/settings.json](vscode/settings.json) | Editor appearance, formatting, inline suggestions, and extension preferences |
+| [vscode/keybindings.json](vscode/keybindings.json) | Keyboard shortcuts, including the sidebar toggle fix |
 
 ## Restore in Cursor / Grok Build
 
 1. Open the Command Palette with **Cmd+Shift+P**.
-2. Run **Preferences: Open User Settings (JSON)** and copy in `cursor/settings.json`.
-3. Run **Preferences: Open Keyboard Shortcuts (JSON)** and copy in `cursor/keybindings.json`.
+2. Run **Preferences: Open User Settings (JSON)** and copy in `vscode/settings.json`.
+3. Run **Preferences: Open Keyboard Shortcuts (JSON)** and copy in `vscode/keybindings.json`.
 
 Merge the entries into your existing files if you want to keep local customizations. Later keybinding rules take precedence when their conditions match, so keep the exported rules in their original order.
 
-On my Mac, both files live in `~/Library/Application Support/Cursor/User/`. To refresh this backup, copy the two user files back into `cursor/` and review the diff before committing.
+On my Mac, both files live in `~/Library/Application Support/Cursor/User/`. To refresh this backup, copy the two user files back into `vscode/` and review the diff before committing.
 
 The appearance and formatter settings reference One Dark Modern Pro (`aleksa-codes.one-dark-modern-pro`), Charmed Nest Icons (`aaa-lt.charmed-nest-icons`), and Oxc (`oxc.oxc-vscode`). Install those extensions to restore that setup.
 
@@ -36,4 +36,4 @@ Inline suggestions are enabled in the exported settings. Grok Build stores some 
 
 ## Reuse in another editor
 
-In VS Code, use the same two Command Palette commands and merge the settings and shortcuts you want. Cursor-specific settings, theme names, or commands may need adjustment. For editors with a different configuration format, use the shortcut table and settings file as a reference for recreating the setup.
+In VS Code, use the same two Command Palette commands and merge the settings and shortcuts you want. On macOS, VS Code stores these files in `~/Library/Application Support/Code/User/`. Cursor-specific settings, theme names, or commands may need adjustment. For editors with a different configuration format, use the shortcut table and settings file as a reference for recreating the setup.
